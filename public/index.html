@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Joke Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>🎭 Joke Generator</h1>
+      
+      <div class="controls">
+        <select id="categorySelect">
+          <option value="Any">Any Category</option>
+          <option value="general">General</option>
+          <option value="knock-knock">Knock-Knock</option>
+          <option value="programming">Programming</option>
+        </select>
+        <button id="generateBtn" class="btn">Get a Joke</button>
+      </div>
+      
+      <div id="jokeContainer" class="joke-container hidden">
+        <div id="jokeText" class="joke-text"></div>
+        <button id="shareBtn" class="btn btn-secondary">Share</button>
+      </div>
+      
+      <div id="loadingSpinner" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Loading joke...</p>
+      </div>
+      
+      <div id="errorMessage" class="error hidden"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
