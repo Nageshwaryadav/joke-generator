@@ -99,8 +99,8 @@ GET /api/joke/:category
 ```
 
 **Valid Categories:**
-- `general` - General jokes
-- `knock-knock` - Knock-knock jokes
+- `Spooky` - Spooky jokes
+- `Pun` - Pun jokes
 - `programming` - Programming jokes
 - `Any` - Random from any category
 
